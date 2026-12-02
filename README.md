@@ -35,7 +35,7 @@ Se creó el archivo `recommendation_system.py` y se utilizó el chat de **GitHub
 ### 4. Generación del dataset de prueba (`products.csv`) y ejecución
 Con ayuda de GitHub Copilot se generó el archivo `products.csv` con 30 registros de ejemplo distribuidos en tres categorías (`Electronics`, `Home` y `Sports`). Posteriormente, se ejecutó `recommendation_system.py` verificando un **100% de accuracy** en la evaluación y obteniendo la recomendación `Electronics` para el producto de ejemplo `[1.0, 2.0, 3.0]`.
 
-![Ejecución del modelo en terminal](img/chat_copilot2.png.png)
+![Ejecución del modelo en terminal](img/chat_copilot2.png)
 
 ### 5. Control de versiones y subida a GitHub
 Finalmente, se registraron los cambios locales y se subieron al repositorio remoto mediante los comandos:
